@@ -27,11 +27,10 @@ Users can upload images or videos for detection or run live webcam inference —
 | **Processing** | OpenCV, Pillow, NumPy |
 | **Deployment Ready** | Works locally or on any Flask-compatible server |
 
----
 
 ## 📂 Project Structure
 
-```
+
 
 YOLO-Flask-App/
 ├── app.py
@@ -45,9 +44,6 @@ YOLO-Flask-App/
 ├── predict.html   # Upload & webcam interface
 └── result.html    # Displays prediction result
 
-````
-
----
 
 ## ⚙️ Installation & Setup
 
@@ -55,7 +51,7 @@ YOLO-Flask-App/
    ```bash
    git clone https://github.com/yourusername/yolo11-flask-app.git
    cd yolo11-flask-app
-````
+
 
 2. **(Optional) Create a virtual environment**
 
@@ -136,6 +132,20 @@ This app uses a **fine-tuned YOLOv11n model**, trained on your custom dataset.
 4. Wait for detection → view annotated results on **Result** page.
 5. Files saved automatically in `/results/`.
 
+ ## 📸 ScreenShots
+
+1. Home
+   <img width="1591" height="848" alt="image" src="https://github.com/user-attachments/assets/5c6b12f9-946f-47ae-9f95-a6cfa9e8c962" />
+
+2. Overview
+   <img width="1555" height="852" alt="image" src="https://github.com/user-attachments/assets/b5c0c3ff-b28e-41c0-9262-24e62641f38f" />
+
+3. Predict
+   <img width="1530" height="826" alt="image" src="https://github.com/user-attachments/assets/cbe57ba4-744e-4a08-9f98-7cdb2dd82574" />
+
+4. Result
+   <img width="1474" height="811" alt="image" src="https://github.com/user-attachments/assets/d921a529-0518-4931-bc8a-8197636dd18d" />
+
 ---
 
 ## 👨‍💻 Author
@@ -158,9 +168,4 @@ This project is open-source under the **MIT License** — you’re free to use a
 * [Flask](https://flask.palletsprojects.com/)
 * [OpenCV](https://opencv.org/)
 
-```
-
----
-
-Would you like me to add **image previews** (e.g., the two you used on your homepage) into the README under a “Preview” section so it looks good on GitHub?
 ```
